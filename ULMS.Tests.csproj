@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NUnit" Version="4.1.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.5.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Reference Services and Models from the main project directly (no WinForms UI dependency) -->
+    <Compile Include="..\ULMSWinFormsApp\Models\Student.cs" />
+    <Compile Include="..\ULMSWinFormsApp\Models\MarkRecord.cs" />
+    <Compile Include="..\ULMSWinFormsApp\Models\Enrollment.cs" />
+    <Compile Include="..\ULMSWinFormsApp\Services\LoginService.cs" />
+    <Compile Include="..\ULMSWinFormsApp\Services\MarksService.cs" />
+    <Compile Include="..\ULMSWinFormsApp\Services\EnrollmentService.cs" />
+    <Compile Include="..\ULMSWinFormsApp\Services\StudentService.cs" />
+  </ItemGroup>
+
+</Project>

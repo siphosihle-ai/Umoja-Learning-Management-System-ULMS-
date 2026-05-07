@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ULMSWinFormsApp/ULMSWinFormsApp.csproj" />
+  <Project Path="ULMS.Tests/ULMS.Tests.csproj" />
+</Solution>
